@@ -1,7 +1,7 @@
 import { Carousel } from "react-bootstrap";
-import foto1 from "../assets/carru1.jpg"
-import foto2 from "../assets/carru2.jpg"
-import foto3 from "../assets/fotoportada.webp"
+import foto1 from "../assets/cuatro.jpeg"
+import foto2 from "../assets/tres.jpeg"
+import foto3 from "../assets/seis.jpg"
 
 const Carrusel = () => {
   return (
